@@ -1,0 +1,4 @@
+## Nov 28 2026
+
+Capsule island, island size & position settings, Spoofing (Play Integrity fingerprint fetch, Photos as Pixel XL)
+
