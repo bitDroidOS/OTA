@@ -1,13 +1,13 @@
 {
   "response": [
     {
-      "datetime": 1794625383,
-      "filename": "bitDroid-1.0-20261114-OFFICIAL-frankel.zip",
-      "id": "89531f259fb5d18ecf5a9f4f62c59d37392c0aec8839e6c789bcd4c3fe1275fe",
+      "datetime": 1795906970,
+      "filename": "bitDroid-1.0-20261128-OFFICIAL-frankel.zip",
+      "id": "f1bf9db54b508e27ff75d850250cedbeab971e66b6b9e5b35b693bfcb4695876",
       "romtype": "OFFICIAL",
-      "size": 1723273937,
-      "url": "https://github.com/bitDroidOS/OTA/releases/download/v1.0-20261114/bitDroid-1.0-20261114-OFFICIAL-frankel.zip",
-      "version": "24.0"
+      "size": 2124739537,
+      "url": "https://github.com/bitDroidOS/OTA/releases/download/frankel-20261128-2302/bitDroid-1.0-20261128-OFFICIAL-frankel.zip",
+      "version": "1.0"
     }
   ]
 }
